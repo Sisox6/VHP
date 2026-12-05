@@ -1,0 +1,46 @@
+# --- Données personnelles : JAMAIS dans le dépôt (dépôt public) ---
+private/
+**/private/
+*consentement*
+*Consentement*
+*consent*
+*contacts*
+*Contacts*
+*coordonnees*
+*coordonnées*
+*Coordonnees*
+*Coordonnées*
+*.vcf
+# Notes brutes (non anonymisées) et enregistrements d'entretiens
+brut/
+raw/
+*-brut.*
+*.m4a
+*.wav
+*.aac
+recordings/
+enregistrements/
+
+# --- Notes de travail et documents Epitech (jamais publics) ---
+contexte/
+presentations-source/
+*.pptx
+endStudyProject*
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.key
+
+# --- Outillage ---
+node_modules/
+out/
+build/
+dist/
+.remotion/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
