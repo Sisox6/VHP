@@ -54,4 +54,4 @@ En cas de doute, on généralise (« un hôpital d'Île-de-France » devient « 
 
 ## Preuves documentaires (sources publiques)
 
-Les chiffres publics qui établissent le problème (CERT Santé, ANS, Cour des comptes, retours d'expérience d'hôpitaux attaqués) sont listés avec leurs liens dans le [dossier de cadrage](../framing.md#ce-qui-létablit-aujourdhui-sources-publiques). Ils complètent les entretiens, sans les remplacer.
+Les chiffres publics qui établissent le problème (CERT Santé, ANS, Cour des comptes, retours d'expérience d'hôpitaux attaqués) sont listés avec leurs liens dans le [annexes du dossier de cadrage](../framing-annexes.md#a-sources-publiques-du-problème). Ils complètent les entretiens, sans les remplacer.

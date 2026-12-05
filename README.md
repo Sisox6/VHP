@@ -18,7 +18,8 @@ Projet de fin d'études (ESP) Epitech Paris · MSc 1 · **Phase 1 · Idéation (
 |---|---|
 | Le 50 mots | [ci-dessus](#vhp--veilleuse-hospitalière) |
 | Site vitrine (GitHub Pages) | https://sisox6.github.io/VHP/ · source : [`site/`](site/) |
-| Dossier de cadrage : problème, personas, valeur, **analyse de l'existant et des concurrents**, PBS et fonctions | [`docs/ideation/framing.md`](docs/ideation/framing.md) |
+| Dossier de cadrage (une page) : problème, personas, valeur, **analyse de l'existant et des concurrents** | [`docs/ideation/framing.md`](docs/ideation/framing.md) |
+| Annexes du cadrage : sources publiques, détail des concurrents, PBS et fonctions | [`docs/ideation/framing-annexes.md`](docs/ideation/framing-annexes.md) |
 | Étude de faisabilité (technique, légale, économique) et hypothèse la plus risquée | [`docs/ideation/feasibility.md`](docs/ideation/feasibility.md) |
 | Preuves terrain : protocole et modèle de fiche anonymisée | [`docs/ideation/field-evidence/`](docs/ideation/field-evidence/) |
 | Fiches de poste pour le Mercato | [`docs/recruitment/job-descriptions/`](docs/recruitment/job-descriptions/) |
@@ -45,7 +46,8 @@ Projet de fin d'études (ESP) Epitech Paris · MSc 1 · **Phase 1 · Idéation (
 ├── docs/
 │   ├── ideation/
 │   │   ├── field-evidence/     # Protocole d'entretien et fiches anonymisées
-│   │   ├── framing.md          # Problème, personas, valeur, concurrents, PBS, fonctions
+│   │   ├── framing.md          # Une page : problème, personas, valeur, concurrents
+│   │   ├── framing-annexes.md  # Sources, détail des concurrents, PBS, fonctions
 │   │   └── feasibility.md      # Faisabilité technique, légale, économique, hypothèse risquée
 │   └── recruitment/
 │       └── job-descriptions/   # Fiches de poste (Mercato phase 2)

@@ -1,6 +1,6 @@
 # Fiches de poste · Mercato phase 2
 
-VHP sera construit par **7 personnes** : 3 fondateurs (Promoters) et 4 partners recrutés au Mercato. Chaque profil découle d'un point dur identifié dans l'[étude de faisabilité](../../ideation/feasibility.md) et prend en charge un ou plusieurs lots du [PBS](../../ideation/framing.md#5-pbs--product-breakdown-structure).
+VHP sera construit par **7 personnes** : 3 fondateurs (Promoters) et 4 partners recrutés au Mercato. Chaque profil découle d'un point dur identifié dans l'[étude de faisabilité](../../ideation/feasibility.md) et prend en charge un ou plusieurs lots du [PBS](../../ideation/framing-annexes.md#c-pbs--product-breakdown-structure).
 
 | Profil | Lots PBS principaux | Fiche |
 |---|---|---|

@@ -3,7 +3,7 @@
 > Phase 1 · Idéation (T7). On identifie ce que le problème **impose** à toute solution et on **compare des options**. Aucune technologie n'est choisie ici : ce choix appartient à la phase 2.
 > Les valeurs entre crochets `[à compléter]` ne sont pas encore établies : nous ne publions aucun chiffre non sourcé.
 
-Voir aussi : [dossier de cadrage](framing.md) (problème, personas, concurrents, PBS).
+Voir aussi : [dossier de cadrage](framing.md) (problème, personas, concurrents) et ses [annexes](framing-annexes.md) (sources, PBS, fonctions).
 
 ---
 
