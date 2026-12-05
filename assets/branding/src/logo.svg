@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Logo VHP, Veilleuse hospitalière : une veilleuse lumineuse au sommet d'un tracé de pouls">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#22D3EE" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="208" fill="#0B1020"/>
+  <circle cx="512" cy="300" r="300" fill="url(#halo)"/>
+  <path d="M96 470 H360" fill="none" stroke="#3A4A66" stroke-width="22" stroke-linecap="round"/>
+  <path d="M360 470 H410 L440 410 L478 540 L512 300 L548 520 L572 470 H664" fill="none" stroke="#22D3EE" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M664 470 H928" fill="none" stroke="#3A4A66" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="512" cy="300" r="30" fill="#F5F8FC" filter="url(#glow)"/>
+  <text x="512" y="790" text-anchor="middle" font-family="'Space Grotesk', Arial, sans-serif" font-weight="700" font-size="250" letter-spacing="-6" fill="#F5F8FC">VHP<tspan fill="#22D3EE">_</tspan></text>
+  <text x="512" y="880" text-anchor="middle" font-family="'JetBrains Mono', 'Courier New', monospace" font-weight="500" font-size="40" letter-spacing="4" fill="#8896AB">VEILLEUSE HOSPITALIÈRE</text>
+</svg>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>VHP · bannière</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500;700&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; width: 1920px; height: 640px; overflow: hidden; background: #0B1020; }
+  .b { position: relative; width: 1920px; height: 640px; overflow: hidden;
+       background: radial-gradient(900px 520px at 1380px 300px, rgba(34,211,238,.16), transparent 70%), #0B1020; }
+  .pulse { position: absolute; left: 0; top: 380px; width: 1920px; height: 160px; }
+  .txt { position: absolute; left: 120px; top: 92px; }
+  .eyebrow { font: 500 26px 'JetBrains Mono', monospace; letter-spacing: 2px; color: #22D3EE; margin: 0 0 18px; }
+  h1 { font: 700 168px/1 'Space Grotesk', sans-serif; letter-spacing: -4px; color: #F5F8FC; margin: 0; }
+  h1 span { color: #22D3EE; }
+  .name { font: 500 44px 'Space Grotesk', sans-serif; color: #F5F8FC; margin: 18px 0 0; }
+  .tag { position: absolute; right: 120px; top: 150px; width: 640px; text-align: right;
+         font: 500 40px/1.3 'Inter', sans-serif; color: #C9D4E3; }
+  .tag b { color: #F5F8FC; font-weight: 500; }
+  .foot { position: absolute; left: 120px; bottom: 40px; font: 500 22px 'JetBrains Mono', monospace; color: #8896AB; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+<div class="b">
+  <svg class="pulse" viewBox="0 0 1920 160" width="1920" height="160" aria-hidden="true">
+    <path d="M0 100 H260 L280 100 L298 60 L318 140 L338 10 L358 120 L372 100 H620 L638 100 L656 60 L676 140 L696 10 L716 120 L730 100 H900" fill="none" stroke="#3A4A66" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M900 100 H1000 L1018 60 L1038 140 L1058 10 L1078 120 L1092 100 H1300 L1318 60 L1338 140 L1358 10 L1378 120 L1392 100 H1450" fill="none" stroke="#22D3EE" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M1450 100 H1620 L1638 60 L1658 140 L1678 10 L1698 120 L1712 100 H1920" fill="none" stroke="#3A4A66" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  </svg>
+  <div class="txt">
+    <p class="eyebrow">&lt; ESP · EPITECH PARIS /&gt;</p>
+    <h1>VHP<span>_</span></h1>
+    <p class="name">Veilleuse hospitalière</p>
+  </div>
+  <p class="tag">Le système peut tomber.<br><b>Le soin, lui, ne doit pas s'arrêter.</b></p>
+  <p class="foot">CONTINUITÉ DES SOINS PENDANT UNE CYBERATTAQUE · MULTI-ÉDITEURS · ZÉRO RESSAISIE</p>
+</div>
+</body>
+</html>
