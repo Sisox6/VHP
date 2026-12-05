@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VHP · Veilleuse hospitalière</title>
+<meta name="description" content="VHP assure la continuité des soins quand le système informatique d'un hôpital tombe, à la suite d'une cyberattaque ou d'une panne. Projet de fin d'études Epitech Paris.">
+<meta property="og:title" content="VHP · Veilleuse hospitalière">
+<meta property="og:description" content="Le système peut tomber. Le soin, lui, ne doit pas s'arrêter.">
+<meta property="og:image" content="media/banner.png">
+<link rel="icon" href="media/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="media/logo.png" alt="" width="32" height="32"> VHP<span class="cur">_</span></a>
+  <nav>
+    <a href="#probleme">Problème</a>
+    <a href="#solution">Solution</a>
+    <a href="#concurrence">Concurrence</a>
+    <a href="#faisabilite">Faisabilité</a>
+    <a href="#recrutement" class="cta">On recrute</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero dark">
+    <div class="wrap">
+      <p class="eyebrow">&lt; ESP · EPITECH PARIS · MSC 1 · PHASE 1 IDÉATION /&gt;</p>
+      <p class="night">2 h du matin. <span class="dim">Les écrans de l'hôpital s'éteignent</span><span class="cur blink">_</span></p>
+      <h1>VHP<span class="cur">_</span></h1>
+      <p class="name">Veilleuse hospitalière</p>
+      <p class="lead">Toujours allumée, même quand le système informatique s'éteint.</p>
+      <p class="fifty">VHP assure la continuité des soins quand le système informatique d'un hôpital tombe, à la suite d'une cyberattaque ou d'une panne. Il conserve en permanence une copie sécurisée des informations vitales des patients, consultable pendant la crise. Les soins notés pendant la panne sont ensuite réintégrés automatiquement, sans ressaisie.</p>
+      <div class="actions">
+        <a class="btn" href="#recrutement">Rejoindre l'équipe</a>
+        <a class="btn ghost" href="#teaser">Voir le teaser</a>
+      </div>
+    </div>
+    <svg class="pulse" viewBox="0 0 1920 160" preserveAspectRatio="none" aria-label="Tracé de pouls : la ligne du système s'interrompt, la ligne VHP prend le relais, puis le système reprend">
+      <path class="si" d="M0 100 H260 L280 100 L298 60 L318 140 L338 10 L358 120 L372 100 H620 L638 100 L656 60 L676 140 L696 10 L716 120 L730 100 H900"/>
+      <path class="vhp" d="M900 100 H1000 L1018 60 L1038 140 L1058 10 L1078 120 L1092 100 H1300 L1318 60 L1338 140 L1358 10 L1378 120 L1392 100 H1450"/>
+      <path class="si" d="M1450 100 H1620 L1638 60 L1658 140 L1678 10 L1698 120 L1712 100 H1920"/>
+    </svg>
+  </section>
+
+  <!-- PROBLÈME -->
+  <section id="probleme" class="light">
+    <div class="wrap">
+      <p class="eyebrow">&lt; LE PROBLÈME /&gt;</p>
+      <h2>Le mode dégradé est devenu courant<span class="cur">_</span></h2>
+      <p class="intro">Quand le système d'information d'un hôpital tombe (rançongiciel, compte compromis, panne d'un éditeur), les soignants perdent d'un coup l'accès au dossier des patients. Quels médicaments, à quelle heure, quelles allergies ? Ils repassent au papier, parfois pendant des semaines. Puis il faut tout ressaisir.</p>
+      <div class="grid3">
+        <article class="card stat">
+          <p class="n">764</p>
+          <p>incidents de sécurité déclarés par les établissements de santé en 2025 (749 en 2024, 581 en 2023).</p>
+          <a class="src" href="https://www.caducee.net/actualite-medicale/16900/cybersecurite-en-sante-2025-les-rancongiciels-reculent-les-comptes-compromis-progressent.html">Source : CERT Santé, via Caducée.net</a>
+        </article>
+        <article class="card stat">
+          <p class="n">38 %</p>
+          <p>des signalements 2025 ont entraîné un mode dégradé ou une interruption de la prise en charge.</p>
+          <a class="src" href="https://esante.gouv.fr/actualites/cybersecurite-un-niveau-de-menace-qui-s-installe-une-resilience-qui-s-organise">Source : Agence du numérique en santé</a>
+        </article>
+        <article class="card stat">
+          <p class="n">30 M€</p>
+          <p>coût moyen pour un hôpital attaqué : 10 M€ de gestion de crise et 20 M€ de recettes perdues.</p>
+          <a class="src" href="https://www.banquedesterritoires.fr/cybersecurite-des-etablissements-de-sante-une-reponse-tardive-et-incomplete-juge-la-cour-des">Source : Cour des comptes, janvier 2025</a>
+        </article>
+      </div>
+      <div class="banner">
+        <p class="key-warn">L'ANGLE MORT</p>
+        <p>Tout protège le système informatique : sauvegardes, plans de continuité et de reprise. <strong>Rien ne protège les premières heures du soin.</strong> À Versailles, il a fallu <a href="https://www.economiematin.fr/?p=177760">18 mois</a> pour rétablir le système, avec une activité en baisse de 20 %.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERSONA -->
+  <section class="dark">
+    <div class="wrap">
+      <p class="eyebrow">&lt; POUR QUI /&gt;</p>
+      <h2>Une nuit de Claire, cadre de santé<span class="cur">_</span></h2>
+      <ol class="timeline">
+        <li><span class="t">02:00</span><p>Les écrans s'éteignent. Plus d'accès au dossier patient.</p></li>
+        <li><span class="t">02:15</span><p>Quel traitement pour la chambre 12 ? Elle cherche les impressions de la veille, appelle la pharmacie.</p></li>
+        <li><span class="t">07:00</span><p>Relève de l'équipe de jour : transmissions à l'oral et sur papier.</p></li>
+        <li><span class="t">J+10</span><p>Retour du système : tout ce qui a été noté à la main doit être ressaisi.</p></li>
+      </ol>
+      <p class="note">Persona composite, construit à partir de sources publiques et affiné par nos entretiens terrain.</p>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section id="solution" class="light">
+    <div class="wrap">
+      <p class="eyebrow">&lt; NOTRE RÉPONSE /&gt;</p>
+      <h2>Un dossier minimum de crise, toujours disponible<span class="cur">_</span></h2>
+      <p class="intro">Identité, traitements en cours, plan de soins, allergies, derniers résultats critiques : l'essentiel de chaque patient, gardé à l'abri de la panne.</p>
+      <div class="flow">
+        <article class="card step">
+          <p class="key">01 · AVANT</p>
+          <h3>On prépare</h3>
+          <p>VHP copie en continu, à sens unique, le dossier minimum de chaque patient, en dehors du système de l'hôpital.</p>
+        </article>
+        <article class="card step warn">
+          <p class="key-warn">02 · PENDANT</p>
+          <h3>On soigne</h3>
+          <p>Les soignants consultent le dossier et notent les soins sur des postes de secours, même sans réseau, avec un accès d'urgence indépendant.</p>
+        </article>
+        <article class="card step">
+          <p class="key">03 · APRÈS</p>
+          <h3>On recolle</h3>
+          <p>Les saisies de crise sont vérifiées par les soignants, puis réintégrées dans le dossier patient. Zéro ressaisie.</p>
+        </article>
+      </div>
+      <p class="goal"><strong>Objectif :</strong> retrouver les informations vitales en quelques minutes, pas en quelques heures.</p>
+    </div>
+  </section>
+
+  <!-- TEASER -->
+  <section id="teaser" class="dark">
+    <div class="wrap">
+      <p class="eyebrow">&lt; TEASER /&gt;</p>
+      <h2>2 minutes pour comprendre<span class="cur">_</span></h2>
+      <video class="video" controls preload="metadata" poster="media/banner.png">
+        <source src="media/teaser.mp4" type="video/mp4">
+        Votre navigateur ne lit pas la vidéo : <a href="media/teaser.mp4">télécharger le teaser</a>.
+      </video>
+    </div>
+  </section>
+
+  <!-- CONCURRENCE -->
+  <section id="concurrence" class="light">
+    <div class="wrap">
+      <p class="eyebrow">&lt; CONCURRENCE /&gt;</p>
+      <h2>Ce qui existe déjà<span class="cur">_</span></h2>
+      <p class="intro">Deux éditeurs américains, Epic et Oracle Health, proposent déjà des outils de secours. Bonne nouvelle : le besoin est réel. Mais chacun ne protège que son propre logiciel, très peu présent dans les hôpitaux français.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Pendant la crise</th><th>Papier, kit ANS</th><th>Sauvegardes</th><th>Epic BCA, Oracle 724Access</th><th class="hl">VHP</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Utilisable dès la première heure</td><td>Oui</td><td class="no">Non : jours ou semaines</td><td>Oui</td><td class="hl">Oui</td></tr>
+            <tr><td>Données du patient à jour</td><td class="no">Non</td><td>Après restauration</td><td>Oui</td><td class="hl">Oui, dossier minimum</td></tr>
+            <tr><td>Fonctionne avec tout logiciel de dossier patient</td><td>Oui</td><td>Oui</td><td class="no">Non : un seul éditeur</td><td class="hl">Oui</td></tr>
+            <tr><td>Saisie pendant la crise, puis réintégration</td><td class="no">Non : ressaisie</td><td>Sans objet</td><td class="no">Limitée : ressaisie</td><td class="hl">Oui, automatique</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Également étudiés : Mon espace santé (des documents, pas les soins en cours de l'hospitalisation) et le projet CKISA de Docaposte (en développement). Analyse complète dans le <a href="https://github.com/Sisox6/VHP/blob/main/docs/ideation/framing.md#4-analyse-de-lexistant-et-des-concurrents">dossier de cadrage</a>.</p>
+
+      <h3 class="sub">Ce qui différencie VHP</h3>
+      <div class="grid3 diff">
+        <div class="card"><p class="key">MULTI-ÉDITEURS</p><p>Fonctionne quel que soit le logiciel de l'hôpital : dossier patient, laboratoire, pharmacie.</p></div>
+        <div class="card"><p class="key">HORS DE LA PANNE</p><p>Indépendant de l'éditeur, du réseau et de l'annuaire de l'hôpital. Consultable même sans réseau.</p></div>
+        <div class="card"><p class="key">ZÉRO RESSAISIE</p><p>Les soins notés pendant la crise reviennent automatiquement dans le dossier patient.</p></div>
+        <div class="card"><p class="key">PENSÉ CYBER</p><p>Repère les données corrompues juste avant l'attaque et revient au dernier état sain.</p></div>
+        <div class="card"><p class="key">PENSÉ POUR LA FRANCE</p><p>Conçu pour l'hébergement certifié HDS, le RGPD et les référentiels de l'ANS.</p></div>
+        <div class="card"><p class="key">FINANÇABLE</p><p>Face à une crise jusqu'à 30 M€, le programme public CaRE (<a href="https://next.ink/163968/cybersecurite-la-cour-des-comptes-met-les-hopitaux-en-pls/">750 M€ sur 5 ans</a>) est un levier.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAISABILITÉ -->
+  <section id="faisabilite" class="dark">
+    <div class="wrap">
+      <p class="eyebrow">&lt; FAISABILITÉ /&gt;</p>
+      <h2>Ambitieux, pas irréaliste<span class="cur">_</span></h2>
+      <div class="grid3">
+        <article class="card">
+          <p class="key">TECHNIQUE</p>
+          <p>Démontrable de bout en bout <strong>sans aucune donnée réelle</strong> : patients synthétiques (Synthea), serveur FHIR de test, dossier patient open source que l'on fait tomber volontairement. Architecture (cloud HDS, sur site, hybride) comparée en phase 2.</p>
+        </article>
+        <article class="card">
+          <p class="key">LÉGAL</p>
+          <p>Les données appartiennent à l'hôpital ; l'éditeur est sous-traitant (RGPD art. 28) et doit les restituer. Le produit réel exige un hébergeur HDS et une analyse d'impact. Le Data Act renforce la portabilité.</p>
+        </article>
+        <article class="card">
+          <p class="key">ÉCONOMIQUE</p>
+          <p>Abonnement par établissement, face aux 30 M€ que peut coûter une attaque. Financement possible via le programme CaRE. Chiffrage détaillé en cours.</p>
+        </article>
+      </div>
+      <div class="banner">
+        <p class="key-warn">NOTRE HYPOTHÈSE LA PLUS RISQUÉE</p>
+        <p><strong>Les éditeurs laisseront-ils l'hôpital extraire ses flux en continu ?</strong> Notre plan : capter les flux qui circulent déjà dans l'hôpital, des clauses de réversibilité dans les marchés, faire de l'éditeur un allié, et démontrer le concept sur un logiciel open source.</p>
+      </div>
+
+      <h3 class="sub">Assez dur pour une équipe de 7</h3>
+      <div class="grid3 challenges">
+        <div><p class="key">HORS LIGNE, SANS CONFLIT</p><p>Saisir sur plusieurs postes coupés du réseau, puis tout fusionner sans perte.</p></div>
+        <div><p class="key">IDENTITÉ D'URGENCE</p><p>S'authentifier quand l'annuaire de l'hôpital est compromis.</p></div>
+        <div><p class="key">INTEROPÉRABILITÉ</p><p>Lire les flux HL7 et FHIR de nombreux éditeurs.</p></div>
+        <div><p class="key">DERNIER ÉTAT SAIN</p><p>Repérer les données altérées juste avant la panne.</p></div>
+        <div><p class="key">SÉCURITÉ DE VHP</p><p>Une cible pleine de données vitales : chiffrement, flux à sens unique.</p></div>
+        <div><p class="key">CONFORMITÉ SANTÉ</p><p>Hébergement HDS, RGPD, analyse d'impact.</p></div>
+      </div>
+      <p class="note">Détail dans l'<a href="https://github.com/Sisox6/VHP/blob/main/docs/ideation/feasibility.md">étude de faisabilité</a>.</p>
+    </div>
+  </section>
+
+  <!-- RECRUTEMENT -->
+  <section id="recrutement" class="light">
+    <div class="wrap">
+      <p class="eyebrow">&lt; ON RECRUTE /&gt;</p>
+      <h2>4 profils pour compléter l'équipe<span class="cur">_</span></h2>
+      <p class="intro"><strong>3 fondateurs + 4 partners = 7.</strong> Le domaine santé (HL7, FHIR, HDS) s'apprend dans le projet : nous ne l'exigeons pas à l'entrée.</p>
+      <div class="roles">
+        <a class="card role" href="https://github.com/Sisox6/VHP/blob/main/docs/recruitment/job-descriptions/backend-interoperabilite.md">
+          <h3>Backend et interopérabilité santé</h3>
+          <p><span class="req">Requis</span> API, bases de données</p>
+          <p><span class="learn">Appris</span> HL7, FHIR, flux hospitaliers</p>
+        </a>
+        <a class="card role" href="https://github.com/Sisox6/VHP/blob/main/docs/recruitment/job-descriptions/mobile-hors-ligne.md">
+          <h3>Mobile et hors ligne</h3>
+          <p><span class="req">Requis</span> une app mobile ou web déjà livrée</p>
+          <p><span class="learn">Appris</span> synchronisation, résolution de conflits</p>
+        </a>
+        <a class="card role" href="https://github.com/Sisox6/VHP/blob/main/docs/recruitment/job-descriptions/securite-cryptographie.md">
+          <h3>Sécurité et cryptographie</h3>
+          <p><span class="req">Requis</span> bases en crypto et réseau</p>
+          <p><span class="learn">Appris</span> HDS, menaces propres à la santé</p>
+        </a>
+        <a class="card role" href="https://github.com/Sisox6/VHP/blob/main/docs/recruitment/job-descriptions/cloud-devops.md">
+          <h3>Cloud et DevOps</h3>
+          <p><span class="req">Requis</span> Docker, CI/CD</p>
+          <p><span class="learn">Appris</span> hébergement HDS, haute disponibilité</p>
+        </a>
+      </div>
+      <p class="note">Un profil <a href="https://github.com/Sisox6/VHP/blob/main/docs/recruitment/job-descriptions/ux-sante.md">UX santé</a> est le bienvenu en renfort.</p>
+
+      <h3 class="sub">Dans trois semestres</h3>
+      <div class="grid3">
+        <div class="card step"><p class="key">T8 · SCOPE</p><p>Architecture, choix techniques, découpage en lots, plan de tests avec un établissement.</p></div>
+        <div class="card step"><p class="key">T9 · BUILD</p><p>Consultation de crise du dossier minimum, hors ligne, testée en simulation.</p></div>
+        <div class="card step warn"><p class="key-warn">T10 · RUN</p><p>Saisie de crise et réintégration, éprouvées lors d'un exercice de crise avec un établissement partenaire.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIN -->
+  <section class="dark end">
+    <div class="wrap">
+      <p class="statement">Le système peut tomber.<br>Le soin, lui, ne doit pas s'arrêter<span class="cur">_</span></p>
+      <p class="team">Sofiane FETTAH · [Membre 2] · [Membre 3]</p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/Sisox6/VHP">Le dépôt GitHub</a>
+        <a class="btn ghost" href="media/poster-a3.pdf">L'affiche (PDF)</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>VHP · Veilleuse hospitalière · Projet de fin d'études Epitech Paris, MSc 1 · Phase 1 Idéation (T7). Site vitrine, pas un prototype : aucun code produit n'est écrit à ce stade.</p>
+</footer>
+
+</body>
+</html>
